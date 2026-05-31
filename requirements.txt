@@ -1,0 +1,77 @@
+# AI-Powered Credit Risk Analytics & Loan Approval Prediction Platform
+
+## Overview
+
+This project predicts loan approval decisions using Machine Learning and provides risk assessment, approval probability, and lending recommendations through an interactive Streamlit dashboard.
+
+## Features
+
+* Data Cleaning and Preprocessing
+* Exploratory Data Analysis (EDA)
+* Feature Engineering
+* Loan Approval Prediction
+* Risk Categorization
+* Recommendation Engine
+* Interactive Streamlit Dashboard
+* Feature Importance Analysis
+
+## Dataset
+
+Loan Prediction Dataset (Kaggle)
+
+## Tech Stack
+
+* Python
+* Pandas
+* NumPy
+* Scikit-learn
+* Streamlit
+* Matplotlib
+* Seaborn
+* Joblib
+
+## Machine Learning Models
+
+* Logistic Regression
+* Random Forest Classifier
+
+## Results
+
+| Model               | Accuracy |
+| ------------------- | -------- |
+| Logistic Regression | 78.86%   |
+| Random Forest       | 78.05%   |
+
+## Key Features Used
+
+* Credit History
+* Loan Income Ratio
+* Applicant Income
+* Total Income
+* Loan Amount
+
+## Dashboard Features
+
+* Loan Approval Prediction
+* Approval Probability
+* Risk Category
+* Lending Recommendations
+
+## Project Structure
+
+loan-risk-platform/
+
+├── dashboard/
+
+├── data/
+
+├── notebooks/
+
+├── src/
+
+├── loan_model.pkl
+
+└── README.md
+
+
+
